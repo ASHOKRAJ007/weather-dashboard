@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Real-time weather dashboard with hourly and 7-day forecasts.">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <h1>🌤️ Weather Dashboard</h1>
+            <p>Your Real-Time Weather Companion</p>
+        </header>
+
+        <!-- CITY SEARCH -->
+        <section class="search-section">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+                autocomplete="off"
+            >
+            <button id="searchBtn">Search</button>
+        </section>
+
+        <p id="errorMessage" class="error-message" role="alert"></p>
+
+        <!-- CURRENT WEATHER -->
+        <section class="weather-card">
+
+            <h2 id="cityName">Search for a city</h2>
+
+            <div id="weatherIcon" class="weather-icon">🌤️</div>
+
+            <div class="temperature">
+                <span id="temperature">--</span><span>°C</span>
+            </div>
+
+            <p id="weatherCondition">Weather condition</p>
+            <p id="lastUpdated" class="last-updated"></p>
+
+            <div class="weather-details">
+
+                <div class="detail">
+                    <h3>💧 Humidity</h3>
+                    <p id="humidity">--%</p>
+                </div>
+
+                <div class="detail">
+                    <h3>💨 Wind Speed</h3>
+                    <p id="windSpeed">-- km/h</p>
+                </div>
+
+                <div class="detail">
+                    <h3>🌡️ Feels Like</h3>
+                    <p id="feelsLike">--°C</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SUNRISE AND SUNSET -->
+        <section class="sun-section">
+
+            <div class="sun-card">
+                <div class="sun-icon">🌅</div>
+                <h3>Sunrise</h3>
+                <p id="sunrise">--:--</p>
+            </div>
+
+            <div class="sun-card">
+                <div class="sun-icon">🌇</div>
+                <h3>Sunset</h3>
+                <p id="sunset">--:--</p>
+            </div>
+
+        </section>
+
+        <!-- HOURLY FORECAST -->
+        <section class="forecast-section">
+
+            <h2>🕒 Next 24 Hours</h2>
+
+            <div id="hourlyContainer" class="hourly-container">
+                Search for a city to see hourly weather.
+            </div>
+
+        </section>
+
+        <!-- 7 DAY FORECAST -->
+        <section class="forecast-section">
+
+            <h2>📅 7-Day Weather Forecast</h2>
+
+            <div id="forecastContainer" class="forecast-container">
+                Search for a city to see the forecast.
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Weather data powered by Open-Meteo</p>
+            <p>Weather Dashboard | Built with HTML, CSS and JavaScript</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
